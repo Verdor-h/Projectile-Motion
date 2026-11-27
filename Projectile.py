@@ -13,9 +13,10 @@ flight_Time = (2 * u * math.sin(theta_radian))/g
 t = np.linspace(0,flight_Time,100)
 
 
-x = u * math.cos(theta_radian) * t
+x = u * math.cos(theta_radian) * t + 2
 
-y = ((u * math.sin(theta_radian)) * t) + ((1/2) * (-g) * (t**2))
+y = ((u * math.sin(theta_radian)) * t) + ((1/2) * (-g) * (t**2)) + 1.5
+
 
 
 plt.plot(x,y)
@@ -29,9 +30,13 @@ y_Hoop = [4.4,4.4]
 plt.plot(x_Hoop,y_Hoop)
 
 
+plt.ylim(0,10)
+plt.xlim(0,35)
+plt.grid(True)
+
 plt.show()
 
-y = np.abs(y - 4.4)<0.1
+y = np.abs(y - 3.05)<0.1
 win = False
 
 for i in range(100):
