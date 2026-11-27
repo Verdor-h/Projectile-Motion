@@ -23,4 +23,26 @@ plt.xlabel("X-Axis")
 plt.ylabel("Y-Axis")
 plt.title("Projectile Motion")
 
+x_Hoop = [20,24]
+y_Hoop = [4.4,4.4]
+
+plt.plot(x_Hoop,y_Hoop)
+
+
 plt.show()
+
+y = np.abs(y - 4.4)<0.1
+win = False
+
+for i in range(100):
+    test_x = x[i]
+    test_y = y[i]
+
+    if (21<=test_x<=23) & (test_y == True):
+        win = True
+        break
+
+if win:
+    print("you won")
+else:
+    print("You loose")
